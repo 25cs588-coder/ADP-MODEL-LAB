@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Layout</title>
+
+<style>
+.container{
+  display:grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap:10px;
+}
+
+.header, .footer{ 
+  grid-column:1 / 4;
+  background:lightblue;
+  text-align:center;
+  padding:10px;
+}
+
+.nav{
+  background:lightgreen;
+  padding:20px;
+}
+
+.main{
+  background:white;
+  padding:20px;
+}
+
+.sidebar{
+  background:lightcoral;
+  padding:20px;
+}
+
+.footer{
+  background:gray;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+  <h1>My Website</h1>
+</div>
+
+<div class="nav">
+  <h3>Menu</h3>
+  <p>Home</p>
+  <p>About</p>
+  <p>Services</p>
+  <p>Contact</p>
+</div>
+
+<div class="main">
+  <h2>Welcome</h2>
+  <p>A website layout using CSS Grid.</p>
+</div>
+
+<div class="sidebar">
+  <h3>Sidebar</h3>
+  <p>Latest News</p>
+  <p>Updates</p>
+  <p>Links</p>
+</div>
+
+
+</div>
+
+</body>
+</html>
